@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.agent/
+.idea/
+data/
+cache/
+.pw_profile/
+*.egg-info/
+dist/
+build/

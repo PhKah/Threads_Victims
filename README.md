@@ -33,7 +33,14 @@ Threads_Victims/
 │   │   └── icr_audit/            # Mẫu thẩm định độ tin cậy gán nhãn người–AI (Kappa)
 │   ├── processed/                # Dữ liệu chuẩn hóa cuối cùng phục vụ mô hình và đối chiếu
 │   └── metadata/                 # Codebook, mô tả lược đồ biến và nhật ký làm sạch dữ liệu
-├── src/                          # Mã nguồn xử lý, kiểm định thống kê và vẽ biểu đồ
+├── src/                          # Mã nguồn hệ thống thu thập, xử lý, kiểm định và phân tích
+│   └── threads_hust/             # Threads HUST Crawler V5.0 Apex (crawl, dedup, audit, LLM coding, reports)
+├── tests/                        # Kiểm thử pipeline tự động (pytest)
+│   └── test_pipeline.py
+├── GUIDE_STEP_BY_STEP.md         # Hướng dẫn chi tiết vận hành hệ thống crawl từng bước
+├── pyproject.toml                # Cấu hình đóng gói & phụ thuộc Python
+├── requirements.txt              # Danh sách thư viện cần thiết
+├── .env.example                  # Mẫu biến môi trường (API keys, proxy)
 └── outputs/                      # Sản phẩm đầu ra phục vụ viết báo cáo và bài báo
     ├── tables/                   # Các bảng số liệu kiểm định
     ├── figures/                  # Biểu đồ trực quan hóa
@@ -47,3 +54,25 @@ Threads_Victims/
 1. **Bảo toàn dữ liệu gốc:** Mọi tập tin trong `data/raw/` chỉ được đọc; không chỉnh sửa thủ công trực tiếp.
 2. **Tách biệt phiên bản dữ liệu:** Dữ liệu crawl `v2` và `v6` được lưu riêng trong `data/raw/crawl/` để tránh nhầm lẫn khi đối chiếu và tái lập kết quả.
 3. **Khả năng tái lập (Reproducibility):** Mọi dữ liệu trong `data/interim/`, `data/processed/` và kết quả trong `outputs/` đều được tạo ra từ mã nguồn lưu trong `src/`.
+
+---
+
+## Hệ thống thu thập dữ liệu: Threads HUST Crawler V5.0 Apex
+
+Bộ công cụ thu thập dữ liệu đa tầng trên **Threads (`threads.com`)**, thiết kế khớp 1-1 với khung lý thuyết (**ELM, HSM, Bandwagon/Social Proof, FOMO, Filter Bubble, Giải mã kép**) và bảng mã **15 nhóm nội dung `B5.1`–`B5.15`** trong tài liệu **NCKH 2026–2027** của nhóm nghiên cứu Đại học Bách khoa Hà Nội.
+
+### Điểm nổi bật
+
+1. **Động cơ Crawl Song song Đa luồng (`--workers 6`) & Phục hồi `curl_cffi` HTTP/3:**
+   - Song song hóa toàn bộ tìm kiếm từ khóa/tag (`crawl_search_batch`), dò tài khoản (`crawl_search_users_batch`), crawl profile (`crawl_profiles_batch`), snowball (`crawl_related_batch`), web dork (`discover_post_codes_from_web`) và `fetch_posts_details_batch`.
+   - Khắc phục lỗi sập vĩnh viễn `curl_cffi` khi gặp timeout đơn lẻ; tự động tạo lại session TLS Chrome theo từng thread.
+2. **Hệ thống Khử Trùng Lặp 4 Tầng (`threads-hust dedup`):**
+   - Khử trùng theo `post_id` & `code` → dấu vân tay nội dung (`content_fingerprint` chuẩn hóa Unicode NFC, loại URL, `#hashtag`, `@mention`, số điện thoại Zalo, tiền tố câu view, bộ đếm ngày/phần) → chỉ mục shingle đảo ngược phát hiện gần-trùng (`same_author >= 0.50`, `cross_author >= 0.72` / containment) → hợp nhất metadata (`max` metrics, gộp `replies_sample`, lưu `duplicate_cluster_size` & `merged_codes`).
+   - Nén & gộp trùng `cache/crawl_state.sqlite` bằng `compact_and_deduplicate()` và chống trùng lặp chéo mục trên báo cáo Markdown/Evidence.
+3. **Lọc Nhiễu Chính Xác Cao & An Toàn Unicode/Excel:**
+   - Loại bỏ bẫy từ khóa `"Hà Nội"` thương mại (shop hoa, thủy cung, thanh lý điện thoại), ĐHBK Đà Nẵng (`DUT`, Hòa Khánh, Thanh Vinh) và `"Cao đẳng Bách khoa"`.
+   - Thoát hiểm ký tự phân dòng `\u2028`/`\u2029` trong JSONL và ký tự điều khiển XML bất hợp pháp trong Excel `openpyxl`.
+4. **Quy trình Kiểm định Trực tiếp (`audit-prepare` & `audit-finalize`) & Báo cáo:**
+   - Xuất bộ báo cáo sạch: **Excel 11 sheet có định dạng**, **Markdown phân tích Mean/Median/IQR**, **Gói Tư liệu Phỏng vấn sâu**, và **Interactive HTML5 Dashboard** độc lập.
+
+Xem hướng dẫn cài đặt và vận hành chi tiết từng bước tại [`GUIDE_STEP_BY_STEP.md`](GUIDE_STEP_BY_STEP.md).
