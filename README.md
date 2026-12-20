@@ -17,8 +17,10 @@ Chi tiết đặc tả đề tài xem tại [`docs/research_spec.md`](docs/resea
 ```text
 Threads_Victims/
 ├── README.md                     # Tổng quan dự án và cấu trúc thư mục
-├── docs/                         # Đặc tả đề tài, kế hoạch và hướng dẫn xử lý dữ liệu
+├── docs/                         # Đặc tả đề tài, phân công, danh sách issues và kế hoạch xử lý
 │   ├── research_spec.md
+│   ├── task_allocation.md
+│   ├── github_issues.md
 │   ├── Ke_Hoach_Xu_Ly_Va_Phan_Tich_Du_Lieu_Threads_2026.pdf
 │   └── MÔ TẢ VIỆC TIỀN XỬ LÝ DỮ LIỆU NCKH 2026.pdf
 ├── data/
