@@ -8,7 +8,7 @@
 - **Khung lý thuyết chính:** Lý thuyết Sử dụng và Sự hài lòng (*Uses and Gratifications – U&G*), Mô hình Khả năng Xử lý Chi tiết (*Elaboration Likelihood Model – ELM*) và cơ chế phân phối của hệ thống gợi ý *Threads Feed AI*.
 - **Đầu ra kỳ vọng:** Hệ thống bảng biểu, biểu đồ và kiểm định cho Chương II – Chương III công trình NCKH, đồng thời làm cơ sở phát triển 4 bài báo khoa học.
 
-Chi tiết đặc tả đề tài xem tại [`specs/research_spec.md`](specs/research_spec.md).
+Chi tiết đặc tả đề tài xem tại [`docs/research_spec.md`](docs/research_spec.md).
 
 ---
 
@@ -17,9 +17,8 @@ Chi tiết đặc tả đề tài xem tại [`specs/research_spec.md`](specs/res
 ```text
 Threads_Victims/
 ├── README.md                     # Tổng quan dự án và cấu trúc thư mục
-├── specs/                        # Đặc tả đề tài và tài liệu thiết kế nghiên cứu
-│   └── research_spec.md
-├── docs/                         # Tài liệu kế hoạch và hướng dẫn xử lý dữ liệu (PDF)
+├── docs/                         # Đặc tả đề tài, kế hoạch và hướng dẫn xử lý dữ liệu
+│   ├── research_spec.md
 │   ├── Ke_Hoach_Xu_Ly_Va_Phan_Tich_Du_Lieu_Threads_2026.pdf
 │   └── MÔ TẢ VIỆC TIỀN XỬ LÝ DỮ LIỆU NCKH 2026.pdf
 ├── data/
