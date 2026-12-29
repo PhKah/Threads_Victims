@@ -1,0 +1,41 @@
+﻿Nhóm thang đo dự kiến,Mục hỏi,Số mục hỏi,Cronbach’s Alpha,McDonald’s Omega tổng,Tương quan Pearson r (2 mục),Spearman–Brown,Tương quan biến–tổng hiệu chỉnh,Ghi chú phương pháp
+B4_exploratory_candidate,B4_1,6,0.7753707936053038,0.7781887188351215,,,0.5274849868572514,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+B4_exploratory_candidate,B4_2,6,0.7753707936053038,0.7781887188351215,,,0.5141531700431791,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+B4_exploratory_candidate,B4_3,6,0.7753707936053038,0.7781887188351215,,,0.5263246409864499,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+B4_exploratory_candidate,B4_4,6,0.7753707936053038,0.7781887188351215,,,0.4952359996507707,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+B4_exploratory_candidate,B4_5,6,0.7753707936053038,0.7781887188351215,,,0.5998393299129118,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+B4_exploratory_candidate,B4_6,6,0.7753707936053038,0.7781887188351215,,,0.4737884822109142,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_F1_candidate,NT1,4,0.6983175020653567,0.746517162162368,,,0.2900127657695568,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_F1_candidate,NT2,4,0.6983175020653567,0.746517162162368,,,0.3792321412469212,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_F1_candidate,NT3,4,0.6983175020653567,0.746517162162368,,,0.6728398869720372,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_F1_candidate,NT4,4,0.6983175020653567,0.746517162162368,,,0.6471345584427449,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_F2_candidate,NT6,2,0.4661922412053936,,0.3082213608590858,0.4712067392886511,0.3082213608590858,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+NT_F2_candidate,NT7,2,0.4661922412053936,,0.3082213608590858,0.4712067392886511,0.3082213608590858,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+NT_Risk_candidate,NT1,3,0.695734348778733,0.767352274461726,,,0.3053023910403211,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_Risk_candidate,NT3,3,0.695734348778733,0.767352274461726,,,0.6657079850423132,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_Risk_candidate,NT4,3,0.695734348778733,0.767352274461726,,,0.6126772020431337,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+NT_Algorithm_candidate,NT5,2,0.4523085386459184,,0.2970443451247762,0.45803267442826,0.2970443451247762,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+NT_Algorithm_candidate,NT6,2,0.4523085386459184,,0.2970443451247762,0.45803267442826,0.2970443451247761,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+AH_F1_candidate,AH1,3,0.7312969331441774,0.7523930920227497,,,0.6049947915288668,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F1_candidate,AH2,3,0.7312969331441774,0.7523930920227497,,,0.6319850614064082,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F1_candidate,AH3,3,0.7312969331441774,0.7523930920227497,,,0.4408030985461465,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F2_candidate,AH4,4,0.6604668659291124,0.6729348712904635,,,0.4748166067598658,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F2_candidate,AH5,4,0.6604668659291124,0.6729348712904635,,,0.3038731099979231,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F2_candidate,AH6,4,0.6604668659291124,0.6729348712904635,,,0.5801856123761053,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_F2_candidate,AH7,4,0.6604668659291124,0.6729348712904635,,,0.4164077273590153,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Neg_candidate,AH1,4,0.6595474914422922,0.690424926919617,,,0.5038365245592276,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Neg_candidate,AH2,4,0.6595474914422922,0.690424926919617,,,0.5420311163837496,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Neg_candidate,AH3,4,0.6595474914422922,0.690424926919617,,,0.5225170952351204,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Neg_candidate,AH7,4,0.6595474914422922,0.690424926919617,,,0.2245170444484967,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Function_candidate,AH4,3,0.612027275365122,0.6740188599207932,,,0.3874943023437616,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Function_candidate,AH5,3,0.612027275365122,0.6740188599207932,,,0.3367504388843093,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+AH_Function_candidate,AH6,3,0.612027275365122,0.6740188599207932,,,0.5537923148323052,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_All_candidate,DH1,5,0.8381722827905815,0.8407157928629176,,,0.5939952173900811,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_All_candidate,DH2,5,0.8381722827905815,0.8407157928629176,,,0.6060920767825269,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_All_candidate,DH3,5,0.8381722827905815,0.8407157928629176,,,0.6759678528105839,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_All_candidate,DH4,5,0.8381722827905815,0.8407157928629176,,,0.6476442095278674,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_All_candidate,DH5,5,0.8381722827905815,0.8407157928629176,,,0.6885648119704616,Omega is one-factor omega total; interpret only if group is sufficiently unidimensional.
+DH_Knowledge_candidate,DH2,2,0.8204046757685377,,0.6956818088717395,0.8205334340817483,0.6956818088717395,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+DH_Knowledge_candidate,DH3,2,0.8204046757685377,,0.6956818088717395,0.8205334340817483,0.6956818088717395,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+DH_Support_candidate,DH4,2,0.8302594827402412,,0.7101302583024046,0.8304984428581829,0.7101302583024046,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.
+DH_Support_candidate,DH5,2,0.8302594827402412,,0.7101302583024046,0.8304984428581829,0.7101302583024046,Two-item group: report Pearson r and Spearman–Brown; alpha is shown for completeness only.

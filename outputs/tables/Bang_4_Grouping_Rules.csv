@@ -1,0 +1,5 @@
+﻿Biến gốc,Mức có n<15,Quy tắc gộp
+NAM,NAM=5 (n=10) merged into year 4+,NAM 4 and >4 years combined as 4+
+TRUONG,"TRUONG=8 (n=13), TRUONG=10 (n=8), TRUONG=7 (n=5), TRUONG=9 (n=2), TRUONG=11 (n=1)",all categories with n<15 combined as Other (<15 each)
+DOITUONG,,retain all categories (all n≥15)
+B3,,retain all categories (all n≥15)
