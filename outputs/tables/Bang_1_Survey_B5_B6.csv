@@ -1,0 +1,23 @@
+﻿Biến,Nội dung câu hỏi,Số người chọn,Mẫu số người trả lời,% trên N=511,Tổng lượt chọn trong nhóm,% trên tổng lượt chọn,Quy tắc trả lời
+B5_1,"B5. Nhóm nội dung xu hướng thường gặp – Chia sẻ về áp lực học tập, đời sống sinh viên",314,511,61.448140900195696,3296,9.526699029126211,Multiple response
+B5_2,"B5. Nhóm nội dung xu hướng thường gặp – Bóc phốt, drama, mâu thuẫn cá nhân",380,511,74.36399217221135,3296,11.529126213592232,Multiple response
+B5_3,"B5. Nhóm nội dung xu hướng thường gặp – Kiến thức học thuật, mẹo công nghệ",240,511,46.96673189823875,3296,7.281553398058253,Multiple response
+B5_4,"B5. Nhóm nội dung xu hướng thường gặp – Cơ hội nghề nghiệp, tuyển dụng, việc làm",163,511,31.898238747553812,3296,4.945388349514563,Multiple response
+B5_5,"B5. Nhóm nội dung xu hướng thường gặp – Khoe thành tích, tài chính, lối sống (flexing)",252,511,49.31506849315068,3296,7.645631067961165,Multiple response
+B5_6,"B5. Nhóm nội dung xu hướng thường gặp – Giải trí, meme, nội dung hài hước",367,511,71.81996086105676,3296,11.134708737864075,Multiple response
+B5_7,"B5. Nhóm nội dung xu hướng thường gặp – Tâm lý, tình cảm, bài viết chữa lành",239,511,46.771037181996086,3296,7.25121359223301,Multiple response
+B5_8,"B5. Nhóm nội dung xu hướng thường gặp – Thời sự, sự kiện xã hội nóng",223,511,43.63992172211351,3296,6.765776699029126,Multiple response
+B5_9,"B5. Nhóm nội dung xu hướng thường gặp – Quảng cáo, bán hàng, tiếp thị liên kết",153,511,29.941291585127203,3296,4.641990291262136,Multiple response
+B5_10,"B5. Nhóm nội dung xu hướng thường gặp – Thông tin, sự kiện trong trường (CLB, Đoàn, học vụ)",87,511,17.025440313111545,3296,2.6395631067961167,Multiple response
+B5_11,"B5. Nhóm nội dung xu hướng thường gặp – Review, kinh nghiệm (môn học, giảng viên, ký túc xá, quán ăn)",229,511,44.81409001956947,3296,6.947815533980583,Multiple response
+B5_12,"B5. Nhóm nội dung xu hướng thường gặp – Tâm linh, tarot, tử vi, cung hoàng đạo, phong thủy",111,511,21.72211350293542,3296,3.3677184466019416,Multiple response
+B5_13,"B5. Nhóm nội dung xu hướng thường gặp – Tin đồn, thông tin chưa được kiểm chứng",226,511,44.22700587084149,3296,6.856796116504855,Multiple response
+B5_14,"B5. Nhóm nội dung xu hướng thường gặp – Nội dung tiêu cực mang tính xuyên tạc, kích động, gây chia rẽ",189,511,36.98630136986301,3296,5.734223300970874,Multiple response
+B5_15,"B5. Nhóm nội dung xu hướng thường gặp – Ảnh, video, bài viết do AI tạo ra (kể cả deepfake, ảnh/video giả mạo)",123,511,24.07045009784736,3296,3.7317961165048543,Multiple response
+B6_1,B6. Hành động khi gặp nội dung xu hướng – Đọc lướt qua nội dung bài viết chính trên bảng tin.,327,511,63.99217221135029,1140,28.68421052631579,Multiple response; B6 max 3 selections
+B6_2,B6. Hành động khi gặp nội dung xu hướng – Nhấp vào bài viết để đọc các chuỗi bình luận bên dưới xem cộng đồng mạng đang tranh luận điều gì.,364,511,71.23287671232876,1140,31.92982456140351,Multiple response; B6 max 3 selections
+B6_3,B6. Hành động khi gặp nội dung xu hướng – Dừng lại đọc kỹ khi thấy bài viết có số lượng thả tim hoặc phản hồi đột biến.,183,511,35.81213307240704,1140,16.05263157894737,Multiple response; B6 max 3 selections
+B6_4,B6. Hành động khi gặp nội dung xu hướng – Thả tim (Like) để bày tỏ sự đồng tình hoặc lưu lại bài viết.,97,511,18.98238747553816,1140,8.508771929824562,Multiple response; B6 max 3 selections
+B6_5,"B6. Hành động khi gặp nội dung xu hướng – Để lại bình luận (Comment) tranh luận, bày tỏ quan điểm cá nhân trực tiếp dưới bài viết.",33,511,6.457925636007828,1140,2.8947368421052637,Multiple response; B6 max 3 selections
+B6_6,B6. Hành động khi gặp nội dung xu hướng – Đăng lại (Repost) hoặc trích dẫn bài viết về trang cá nhân kèm suy nghĩ của mình.,34,511,6.653620352250489,1140,2.982456140350877,Multiple response; B6 max 3 selections
+B6_7,B6. Hành động khi gặp nội dung xu hướng – Gửi liên kết bài viết xu hướng vào tin nhắn riêng hoặc nhóm chat cho bạn bè cùng bàn luận.,102,511,19.96086105675147,1140,8.947368421052632,Multiple response; B6 max 3 selections

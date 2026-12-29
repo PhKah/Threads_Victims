@@ -1,0 +1,30 @@
+﻿Biến,Nội dung câu hỏi,Cỡ mẫu (n),Trung bình,Độ lệch chuẩn,Trung vị,Tứ phân vị 1 (Q1),Tứ phân vị 3 (Q3),Khoảng tứ phân vị (IQR),Nhỏ nhất,Lớn nhất
+B1_GIO,"B1. Số giờ sử dụng Threads mỗi ngày (giờ) – giá trị thực, đã sửa 15 → 1,5",511,1.36293542074364,1.6140425419405438,1.0,0.5,1.5,1.0,0.02,10.0
+B1_GIO_log,B1_GIO_log,511,0.7190830126747348,0.4767433817959616,0.6931471805599453,0.4054651081081644,0.9162907318741552,0.5108256237659908,0.0198026272961797,2.3978952727983707
+B4_1,"B4.1. Giải tỏa căng thẳng, tìm kiếm niềm vui sau các giờ học và làm đồ án áp lực.",511,3.522504892367906,0.9026010276817196,4.0,3.0,4.0,1.0,1.0,5.0
+B4_2,"B4.2. Cập nhật thông tin đời sống, tin tức xã hội, văn hóa công nghệ mới.",511,3.50293542074364,0.9432376417226566,4.0,3.0,4.0,1.0,1.0,5.0
+B4_3,"B4.3. Tìm kiếm cơ hội việc làm, học bổng, thực tập kỹ thuật và tham khảo kinh nghiệm học đường.",511,2.98825831702544,0.990077784528057,3.0,2.0,4.0,2.0,1.0,5.0
+B4_4,"B4.4. Đọc tâm sự đời thường, tìm kiếm sự đồng cảm qua những câu chuyện tự sự, chữa lành.",511,3.5205479452054798,0.8961073186947637,4.0,3.0,4.0,1.0,1.0,5.0
+B4_5,"B4.5. Kết nối, theo dõi bạn bè và bắt nhịp các trào lưu mới của giới trẻ để không cảm thấy bị tụt hậu.",511,3.4148727984344425,0.9921722718970578,4.0,3.0,4.0,1.0,1.0,5.0
+B4_6,"B4.6. Bày tỏ quan điểm cá nhân, viết nhật ký hoặc xây dựng thương hiệu cá nhân trên không gian số.",511,3.1037181996086107,1.0842029108083873,3.0,2.0,4.0,2.0,1.0,5.0
+NT1,NT1. Bài viết xu hướng chủ yếu câu tương tác/tranh cãi hơn là cung cấp tri thức.,511,3.328767123287671,0.9275385127965976,3.0,3.0,4.0,1.0,1.0,5.0
+NT2,NT2. Tôi thường chủ động kiểm chứng nguồn gốc trước khi tin vào thông tin xu hướng trên Threads.,511,3.50880626223092,0.837492021407662,4.0,3.0,4.0,1.0,1.0,5.0
+NT3,NT3. Thông tin xu hướng trên Threads dễ gây lệch lạc nhận thức của người trẻ nếu thiếu chọn lọc.,511,3.857142857142857,0.8314544645442974,4.0,3.0,4.0,1.0,1.0,5.0
+NT4,NT4. Thông tin xu hướng trên Threads dễ gây ảnh hưởng đến lối sống của người trẻ nếu thiếu chọn lọc.,511,3.8904109589041096,0.8139265921741926,4.0,3.0,4.0,1.0,1.0,5.0
+NT5,NT5. Thuật toán gợi ý của Threads khiến tôi dễ lướt xem vô thức kéo dài ngoài dự tính.,511,3.448140900195695,0.9438923728268792,4.0,3.0,4.0,1.0,1.0,5.0
+NT6,NT6. Threads chủ yếu đề xuất cho tôi những quan điểm giống với suy nghĩ sẵn có của mình.,511,3.136986301369863,0.7876634083858529,3.0,3.0,4.0,1.0,1.0,5.0
+NT7,"NT7. Bài viết có nhiều lượt thích, chia sẻ thì tôi dễ cho rằng đó là thông tin đáng tin cậy.",511,2.5812133072407044,0.9313490613183912,3.0,2.0,3.0,1.0,1.0,5.0
+AH1,AH1. Xem thông tin xu hướng trên Threads làm tôi tốn thời gian.,511,3.3737769080234834,0.8785110069589727,3.0,3.0,4.0,1.0,1.0,5.0
+AH2,"AH2. Bị giảm tập trung vào việc học, làm đồ án khi xem thông tin xu hướng trên Threads",511,3.2915851272015657,0.9492554523507262,3.0,3.0,4.0,1.0,1.0,5.0
+AH3,"AH3. Các bài viết tiêu cực, bóc phốt hoặc khoe khoang trên Threads gây áp lực tâm lý cho tôi.",511,2.911937377690802,0.9872095571844142,3.0,2.0,4.0,2.0,1.0,5.0
+AH4,"AH4. Threads mang lại cho tôi nhiều kiến thức chuyên môn, cơ hội việc làm.",511,2.87866927592955,0.914456331687842,3.0,2.0,3.0,1.0,1.0,5.0
+AH5,"AH5. Tôi dùng Threads chủ yếu để giải trí, thư giãn sau giờ học.",511,3.6007827788649704,0.7977415263846664,4.0,3.0,4.0,1.0,1.0,5.0
+AH6,"AH6. Tôi dùng Threads để nắm bắt nhanh tin tức, sự kiện trong và ngoài trường.",511,3.287671232876712,0.9358987803146018,3.0,3.0,4.0,1.0,1.0,5.0
+AH7,AH7. Tôi lo lắng mình bị tụt hậu nếu không theo dõi các xu hướng trên Threads.,511,2.524461839530333,0.9655276186440512,3.0,2.0,3.0,1.0,1.0,5.0
+DH1,DH1. Tôi tin tưởng thông tin từ các kênh chính thức của trường hơn các trang cá nhân.,511,3.776908023483366,0.8994197635873784,4.0,3.0,4.0,1.0,1.0,5.0
+DH2,DH2. Tôi nắm rõ Luật An ninh mạng khi tham gia mạng xã hội Threads.,511,3.604696673189824,0.8542267779721009,4.0,3.0,4.0,1.0,1.0,5.0
+DH3,DH3. Tôi đã đọc và nắm rõ Quy chế của Ban công tác sinh viên Đại học khi phát ngôn trên Threads.,511,3.608610567514677,0.8741630322019462,4.0,3.0,4.0,1.0,1.0,5.0
+DH4,DH4. Nhà trường cần trang bị thêm kỹ năng tư duy phản biện và sàng lọc thông tin mạng cho sinh viên.,511,3.8747553816046967,0.7821342651181841,4.0,3.0,4.0,1.0,1.0,5.0
+DH5,DH5. Đoàn Thanh niên và Nhà trường nên phát triển các kênh truyền thông số hấp dẫn để lan tỏa thông tin tích cực.,511,3.88454011741683,0.8070618059861059,4.0,3.0,4.0,1.0,1.0,5.0
+B5_TONG,B5. Tổng số nhóm nội dung đã chọn,511,6.450097847358121,3.364892998650612,6.0,4.0,8.0,4.0,1.0,15.0
+B6_TONG,B6. Tổng số hành động đã chọn,511,2.2309197651663406,0.7805873451149911,2.0,2.0,3.0,1.0,1.0,3.0

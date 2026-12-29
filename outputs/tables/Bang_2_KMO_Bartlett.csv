@@ -1,0 +1,30 @@
+﻿Khối câu hỏi,Cỡ mẫu (n),Số mục hỏi,KMO tổng thể,Bartlett χ²,Bậc tự do,p của Bartlett,Số nhân tố theo phân tích song song,Số eigenvalue > 1,Ghi chú khả năng phân tích nhân tố,Mục hỏi,MSA từng mục
+NT,511,7.0,0.6693684226321411,799.8727224040648,21.0,9.65685665608612e-156,2.0,2.0,EFA proceeded; factor count follows 95th-percentile permutation parallel analysis and is checked against scree/interpretability.,,
+NT,511,,,,,,,,,NT1,0.7930273314585136
+NT,511,,,,,,,,,NT2,0.8455842612358624
+NT,511,,,,,,,,,NT3,0.6345983076682391
+NT,511,,,,,,,,,NT4,0.6428417471698332
+NT,511,,,,,,,,,NT5,0.7915312374940373
+NT,511,,,,,,,,,NT6,0.5871169185543716
+NT,511,,,,,,,,,NT7,0.5292569779126673
+AH,511,7.0,0.6612590304515659,793.8921579690383,21.0,1.7890150299394267e-154,2.0,3.0,EFA proceeded; factor count follows 95th-percentile permutation parallel analysis and is checked against scree/interpretability.,,
+AH,511,,,,,,,,,AH1,0.6113598656579503
+AH,511,,,,,,,,,AH2,0.6280494329053007
+AH,511,,,,,,,,,AH3,0.7371641243858332
+AH,511,,,,,,,,,AH4,0.7273531597128167
+AH,511,,,,,,,,,AH5,0.6266751680205114
+AH,511,,,,,,,,,AH6,0.6262432099662252
+AH,511,,,,,,,,,AH7,0.70888293635599
+ĐH,511,5.0,0.7713407544944743,1098.1766162934057,10.0,1.3046822144771546e-229,1.0,1.0,EFA proceeded; factor count follows 95th-percentile permutation parallel analysis and is checked against scree/interpretability.,,
+ĐH,511,,,,,,,,,DH1,0.8857971019590158
+ĐH,511,,,,,,,,,DH2,0.7377105493699035
+ĐH,511,,,,,,,,,DH3,0.7467879722667374
+ĐH,511,,,,,,,,,DH4,0.7649299861185224
+ĐH,511,,,,,,,,,DH5,0.754649170253619
+B4,511,6.0,0.7871699262670018,736.5741925907874,15.0,2.956226877281226e-147,1.0,1.0,EFA proceeded; factor count follows 95th-percentile permutation parallel analysis and is checked against scree/interpretability.,,
+B4,511,,,,,,,,,B4_1,0.776892275253197
+B4,511,,,,,,,,,B4_2,0.7975723945997827
+B4,511,,,,,,,,,B4_3,0.8124147880198846
+B4,511,,,,,,,,,B4_4,0.8603716470396233
+B4,511,,,,,,,,,B4_5,0.7685230878362952
+B4,511,,,,,,,,,B4_6,0.7242257640550495

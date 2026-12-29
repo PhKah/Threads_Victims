@@ -1,0 +1,104 @@
+﻿group,variable,question_or_meaning,measurement_type,coding_values
+A. Thông tin chung,ID,Số thứ tự theo phiếu ,Định danh,
+A. Thông tin chung,NGUON,Nguồn dữ liệu,Định danh,"1 = File điểm danh CNXHKHN (có MSSV); 
+2 = File khảo sát ẩn danh"
+A. Thông tin chung,GT,A1. Giới tính,Danh nghĩa,"1 = Nam; 
+2 = Nữ"
+A. Thông tin chung,NAM,A2. Sinh viên năm mấy – chuẩn hoá theo khoá MSSV (phiếu ẩn danh giữ nguyên tự khai),Thứ bậc,"1 = Năm 1 (khoá 2026); 
+2 = Năm 2 (khoá 2025); 
+3 = Năm 3 (khoá 2024); 
+4 = Năm 4 (khoá 2023); 
+5 = Trên 4 năm (khoá 2022 trở về trước)"
+A. Thông tin chung,TRUONG,A3. Trường/Khoa/Trung tâm,Danh nghĩa,"1 = Trường Công nghệ thông tin và Truyền thông; 
+2 = Trường Điện - Điện tử; 
+3 = Trường Hoá và Khoa học sự sống; 
+4 = Trường Cơ khí; 
+5 = Trường Kinh tế; 
+6 = Trường Vật liệu; 
+7 = Khoa Toán - Tin; 
+8 = Khoa Ngoại ngữ; 
+9 = Khoa Khoa học và Công nghệ giáo dục; 
+10 = Khoa Vật lý kỹ thuật; 
+11 = Trung tâm đào tạo liên tục (Hệ vừa học vừa làm)"
+A. Thông tin chung,DOITUONG,A4. Đối tượng hiện tại,Danh nghĩa,"1 = Đảng viên (Bao gồm Đảng viên dự bị); 
+2 = Đoàn viên; 
+3 = Chưa kết nạp Đoàn viên"
+B. Thói quen sử dụng Threads (B1–B7),B1_GIO,"B1. Số giờ sử dụng Threads mỗi ngày (giờ) – giá trị thực, đã sửa 15 → 1,5",Thang đo (Scale),Số thực (giờ)
+B. Thói quen sử dụng Threads (B1–B7),B2,B2. Thiết bị truy cập nhiều nhất,Danh nghĩa,"1 = Điện thoại thông minh (Smartphone); 
+2 = Máy tính xách tay (Laptop); 
+3 = Máy tính bảng (Tablet); 
+4 = Máy tính để bàn (Desktop PC)"
+B. Thói quen sử dụng Threads (B1–B7),B3,B3. Thời điểm lướt Threads nhiều nhất,Danh nghĩa,"1 = Ngay khi mới thức dậy vào buổi sáng; 
+2 = Giờ nghỉ trưa hoặc giải lao giữa các ca học/thí nghiệm; 
+3 = Buổi tối trước khi đi ngủ; 
+4 = Bất cứ khi nào có thời gian trống hoặc trong lúc chờ đợi; 
+5 = Trong giờ học trên giảng đường khi bài giảng ít cuốn hút"
+B. Thói quen sử dụng Threads (B1–B7),B4_1,"B4.1. Giải tỏa căng thẳng, tìm kiếm niềm vui sau các giờ học và làm đồ án áp lực.",Thứ bậc (Likert 1-5),"1 = Hoàn toàn không đồng ý; 
+2 = Không đồng ý; 
+3 = Trung lập/ Phân vân; 
+4 = Đồng ý; 
+5 = Hoàn toàn đồng ý"
+B. Thói quen sử dụng Threads (B1–B7),B4_2,"B4.2. Cập nhật thông tin đời sống, tin tức xã hội, văn hóa công nghệ mới.",Thứ bậc (Likert 1-5),
+B. Thói quen sử dụng Threads (B1–B7),B4_3,"B4.3. Tìm kiếm cơ hội việc làm, học bổng, thực tập kỹ thuật và tham khảo kinh nghiệm học đường.",Thứ bậc (Likert 1-5),
+B. Thói quen sử dụng Threads (B1–B7),B4_4,"B4.4. Đọc tâm sự đời thường, tìm kiếm sự đồng cảm qua những câu chuyện tự sự, chữa lành.",Thứ bậc (Likert 1-5),
+B. Thói quen sử dụng Threads (B1–B7),B4_5,"B4.5. Kết nối, theo dõi bạn bè và bắt nhịp các trào lưu mới của giới trẻ để không cảm thấy bị tụt hậu.",Thứ bậc (Likert 1-5),
+B. Thói quen sử dụng Threads (B1–B7),B4_6,"B4.6. Bày tỏ quan điểm cá nhân, viết nhật ký hoặc xây dựng thương hiệu cá nhân trên không gian số.",Thứ bậc (Likert 1-5),
+B. Thói quen sử dụng Threads (B1–B7),B5_1,"B5. Nhóm nội dung xu hướng thường gặp – Chia sẻ về áp lực học tập, đời sống sinh viên",Nhị phân (0/1),0 = Không; 1 = Có
+B. Thói quen sử dụng Threads (B1–B7),B5_2,"B5. Nhóm nội dung xu hướng thường gặp – Bóc phốt, drama, mâu thuẫn cá nhân",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_3,"B5. Nhóm nội dung xu hướng thường gặp – Kiến thức học thuật, mẹo công nghệ",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_4,"B5. Nhóm nội dung xu hướng thường gặp – Cơ hội nghề nghiệp, tuyển dụng, việc làm",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_5,"B5. Nhóm nội dung xu hướng thường gặp – Khoe thành tích, tài chính, lối sống (flexing)",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_6,"B5. Nhóm nội dung xu hướng thường gặp – Giải trí, meme, nội dung hài hước",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_7,"B5. Nhóm nội dung xu hướng thường gặp – Tâm lý, tình cảm, bài viết chữa lành",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_8,"B5. Nhóm nội dung xu hướng thường gặp – Thời sự, sự kiện xã hội nóng",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_9,"B5. Nhóm nội dung xu hướng thường gặp – Quảng cáo, bán hàng, tiếp thị liên kết",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_10,"B5. Nhóm nội dung xu hướng thường gặp – Thông tin, sự kiện trong trường (CLB, Đoàn, học vụ)",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_11,"B5. Nhóm nội dung xu hướng thường gặp – Review, kinh nghiệm (môn học, giảng viên, ký túc xá, quán ăn)",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_12,"B5. Nhóm nội dung xu hướng thường gặp – Tâm linh, tarot, tử vi, cung hoàng đạo, phong thủy",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_13,"B5. Nhóm nội dung xu hướng thường gặp – Tin đồn, thông tin chưa được kiểm chứng",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_14,"B5. Nhóm nội dung xu hướng thường gặp – Nội dung tiêu cực mang tính xuyên tạc, kích động, gây chia rẽ",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_15,"B5. Nhóm nội dung xu hướng thường gặp – Ảnh, video, bài viết do AI tạo ra (kể cả deepfake, ảnh/video giả mạo)",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B5_TONG,B5. Tổng số nhóm nội dung đã chọn,Thang đo (Scale),Số nguyên
+B. Thói quen sử dụng Threads (B1–B7),B6_1,B6. Hành động khi gặp nội dung xu hướng – Đọc lướt qua nội dung bài viết chính trên bảng tin.,Nhị phân (0/1),0 = Không; 1 = Có
+B. Thói quen sử dụng Threads (B1–B7),B6_2,B6. Hành động khi gặp nội dung xu hướng – Nhấp vào bài viết để đọc các chuỗi bình luận bên dưới xem cộng đồng mạng đang tranh luận điều gì.,Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_3,B6. Hành động khi gặp nội dung xu hướng – Dừng lại đọc kỹ khi thấy bài viết có số lượng thả tim hoặc phản hồi đột biến.,Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_4,B6. Hành động khi gặp nội dung xu hướng – Thả tim (Like) để bày tỏ sự đồng tình hoặc lưu lại bài viết.,Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_5,"B6. Hành động khi gặp nội dung xu hướng – Để lại bình luận (Comment) tranh luận, bày tỏ quan điểm cá nhân trực tiếp dưới bài viết.",Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_6,B6. Hành động khi gặp nội dung xu hướng – Đăng lại (Repost) hoặc trích dẫn bài viết về trang cá nhân kèm suy nghĩ của mình.,Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_7,B6. Hành động khi gặp nội dung xu hướng – Gửi liên kết bài viết xu hướng vào tin nhắn riêng hoặc nhóm chat cho bạn bè cùng bàn luận.,Nhị phân (0/1),
+B. Thói quen sử dụng Threads (B1–B7),B6_TONG,B6. Tổng số hành động đã chọn,Thang đo (Scale),Số nguyên
+B. Thói quen sử dụng Threads (B1–B7),B7,B7. Phản ứng với bài viết dùng từ lóng tiêu cực/mỉa mai,Danh nghĩa,"1 = Đọc để hiểu trào lưu nhưng tuyệt đối không tham gia bình luận hay chia sẻ lại; 
+2 = Cảm thấy hài hước, thú vị và có thể sử dụng lại trong giao tiếp thân mật với bạn bè; 
+3 = Thấy phản cảm, khó chịu và chủ động bấm ẩn bài viết, chặn tài khoản hoặc báo cáo vi phạm; 
+4 = Bình thường, xem đó là văn hóa giao tiếp quen thuộc của mạng xã hội hiện nay; 
+5 = Bỏ qua, không quan tâm."
+C. Nhận thức về thông tin xu hướng (NT),NT1,NT1. Bài viết xu hướng chủ yếu câu tương tác/tranh cãi hơn là cung cấp tri thức.,Thứ bậc (Likert 1-5),"1 = Hoàn toàn không đồng ý; 
+2 = Không đồng ý; 
+3 = Trung lập/ Phân vân; 
+4 = Đồng ý; 
+5 = Hoàn toàn đồng ý"
+C. Nhận thức về thông tin xu hướng (NT),NT2,NT2. Tôi thường chủ động kiểm chứng nguồn gốc trước khi tin vào thông tin xu hướng trên Threads.,Thứ bậc (Likert 1-5),
+C. Nhận thức về thông tin xu hướng (NT),NT3,NT3. Thông tin xu hướng trên Threads dễ gây lệch lạc nhận thức của người trẻ nếu thiếu chọn lọc.,Thứ bậc (Likert 1-5),
+C. Nhận thức về thông tin xu hướng (NT),NT4,NT4. Thông tin xu hướng trên Threads dễ gây ảnh hưởng đến lối sống của người trẻ nếu thiếu chọn lọc.,Thứ bậc (Likert 1-5),
+C. Nhận thức về thông tin xu hướng (NT),NT5,NT5. Thuật toán gợi ý của Threads khiến tôi dễ lướt xem vô thức kéo dài ngoài dự tính.,Thứ bậc (Likert 1-5),
+C. Nhận thức về thông tin xu hướng (NT),NT6,NT6. Threads chủ yếu đề xuất cho tôi những quan điểm giống với suy nghĩ sẵn có của mình.,Thứ bậc (Likert 1-5),
+C. Nhận thức về thông tin xu hướng (NT),NT7,"NT7. Bài viết có nhiều lượt thích, chia sẻ thì tôi dễ cho rằng đó là thông tin đáng tin cậy.",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH1,AH1. Xem thông tin xu hướng trên Threads làm tôi tốn thời gian.,Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH2,"AH2. Bị giảm tập trung vào việc học, làm đồ án khi xem thông tin xu hướng trên Threads",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH3,"AH3. Các bài viết tiêu cực, bóc phốt hoặc khoe khoang trên Threads gây áp lực tâm lý cho tôi.",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH4,"AH4. Threads mang lại cho tôi nhiều kiến thức chuyên môn, cơ hội việc làm.",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH5,"AH5. Tôi dùng Threads chủ yếu để giải trí, thư giãn sau giờ học.",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH6,"AH6. Tôi dùng Threads để nắm bắt nhanh tin tức, sự kiện trong và ngoài trường.",Thứ bậc (Likert 1-5),
+"D. Ảnh hưởng đối với học tập, đời sống (AH)",AH7,AH7. Tôi lo lắng mình bị tụt hậu nếu không theo dõi các xu hướng trên Threads.,Thứ bậc (Likert 1-5),
+"E. Nhu cầu định hướng, trách nhiệm công dân số (ĐH)",DH1,DH1. Tôi tin tưởng thông tin từ các kênh chính thức của trường hơn các trang cá nhân.,Thứ bậc (Likert 1-5),
+"E. Nhu cầu định hướng, trách nhiệm công dân số (ĐH)",DH2,DH2. Tôi nắm rõ Luật An ninh mạng khi tham gia mạng xã hội Threads.,Thứ bậc (Likert 1-5),
+"E. Nhu cầu định hướng, trách nhiệm công dân số (ĐH)",DH3,DH3. Tôi đã đọc và nắm rõ Quy chế của Ban công tác sinh viên Đại học khi phát ngôn trên Threads.,Thứ bậc (Likert 1-5),
+"E. Nhu cầu định hướng, trách nhiệm công dân số (ĐH)",DH4,DH4. Nhà trường cần trang bị thêm kỹ năng tư duy phản biện và sàng lọc thông tin mạng cho sinh viên.,Thứ bậc (Likert 1-5),
+"E. Nhu cầu định hướng, trách nhiệm công dân số (ĐH)",DH5,DH5. Đoàn Thanh niên và Nhà trường nên phát triển các kênh truyền thông số hấp dẫn để lan tỏa thông tin tích cực.,Thứ bậc (Likert 1-5),
+,,,,
+GHI CHÚ,,,,
+"Câu Likert (B4, NT, AH, ĐH): 1 = Hoàn toàn không đồng ý … 5 = Hoàn toàn đồng ý.",,,,
+"Câu chọn nhiều (B5, B6) được tách thành biến 0/1: 1 = người trả lời có chọn mục đó; B5_TONG, B6_TONG là tổng số mục đã chọn.",,,,
+"NGUON = 1: khảo sát qua file điểm danh lớp CNXHKHN; NGUON = 2: khảo sát ẩn danh. Dataset không chứa họ tên, MSSV hay email.",,,,
+"Các quy tắc lọc xem sheet ThongKe, mục 1.",,,,
+B. Thói quen sử dụng Threads (derived),B1_GIO_log,"Biến đổi log thời lượng sử dụng: ln(1 + B1_GIO), đơn vị đầu vào là giờ/ngày.",Continuous (derived),Không áp dụng; tạo bằng script 01_preprocess_survey.py.
